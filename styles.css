@@ -1,0 +1,35 @@
+/* Inline ghost completion (CodeMirror widget) */
+.note-agent-ghost {
+	opacity: 0.38;
+	font-style: italic;
+	pointer-events: none;
+	user-select: none;
+	white-space: pre-wrap;
+}
+
+/* Floating selection toolbar */
+.note-agent-float-menu {
+	position: fixed;
+	z-index: 50;
+	display: flex;
+	gap: 4px;
+	padding: 4px 6px;
+	border-radius: 6px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.note-agent-float-btn {
+	font-size: 11px;
+	padding: 2px 8px;
+	border-radius: 4px;
+	cursor: pointer;
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+	color: var(--text-normal);
+}
+
+.note-agent-float-btn:hover {
+	background: var(--background-modifier-hover);
+}

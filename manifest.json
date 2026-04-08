@@ -1,0 +1,9 @@
+{
+	"id": "note-agent",
+	"name": "Note Agent",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.12",
+	"description": "Vault-wide invisible AI assistant (DashScope / Qwen). RAG, ghost text, and graph-aware context.",
+	"author": "",
+	"isDesktopOnly": false
+}
